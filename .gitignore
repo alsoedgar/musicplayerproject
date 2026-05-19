@@ -1,0 +1,47 @@
+# ====================================================================
+# OS Generated Files
+# ====================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ====================================================================
+# Development Tools (VS Code, etc.)
+# ====================================================================
+.vscode/
+!.vscode/extensions.json
+.history/
+*.code-workspace
+
+# ====================================================================
+# C++ Build Artifacts & Compiled Executables
+# ====================================================================
+# Compiled Object files
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables (Windows and Mac/Linux binaries)
+*.exe
+*.out
+musicplayer
+musicplayer.exe
+
+# ====================================================================
+# Local Text / User Database Backups (Optional)
+# ====================================================================
+# If you add file persistence later, uncomment the next line to keep 
+# your personal testing playlists off GitHub:
+#.txt
